@@ -1,0 +1,27 @@
+<Window x:Class="ClickOnceWpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClickOnceWpfApp"
+        mc:Ignorable="d"
+        Title="ClickOnce WPF Application" Height="450" Width="800">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Welcome to ClickOnce WPF Application" 
+                       FontSize="24" 
+                       FontWeight="Bold" 
+                       Margin="0,0,0,20"
+                       HorizontalAlignment="Center"/>
+            <TextBlock x:Name="VersionText" 
+                       FontSize="16" 
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,20"/>
+            <Button Content="Click Me!" 
+                    Width="120" 
+                    Height="40" 
+                    Click="Button_Click"
+                    FontSize="16"/>
+        </StackPanel>
+    </Grid>
+</Window>
