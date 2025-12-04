@@ -21,6 +21,12 @@
                     Width="120" 
                     Height="40" 
                     Click="Button_Click"
+                    FontSize="16"
+                    Margin="0,0,0,10"/>
+            <Button Content="Version Info" 
+                    Width="120" 
+                    Height="40" 
+                    Click="VersionInfoButton_Click"
                     FontSize="16"/>
         </StackPanel>
     </Grid>

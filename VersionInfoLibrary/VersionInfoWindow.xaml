@@ -1,0 +1,68 @@
+<Window x:Class="VersionInfoLibrary.VersionInfoWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Version Information" Height="540" Width="500"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" 
+                   Text="Application Version Information" 
+                   FontSize="20" 
+                   FontWeight="Bold" 
+                   Margin="0,0,0,20"
+                   HorizontalAlignment="Center"/>
+
+        <StackPanel Grid.Row="1" Margin="0,0,0,20">
+            <Border BorderBrush="LightGray" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="Application Name:" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="ApplicationNameText" Text="" FontSize="14"/>
+                </StackPanel>
+            </Border>
+
+            <Border BorderBrush="LightGray" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="Version:" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="VersionText" Text="" FontSize="14"/>
+                </StackPanel>
+            </Border>
+
+            <Border BorderBrush="LightGray" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="File Version:" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="FileVersionText" Text="" FontSize="14"/>
+                </StackPanel>
+            </Border>
+
+            <Border BorderBrush="LightGray" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock Text="Deployment Status:" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="DeploymentStatusText" Text="" FontSize="14"/>
+                </StackPanel>
+            </Border>
+
+            <Border BorderBrush="LightGray" BorderThickness="1" Padding="10">
+                <StackPanel>
+                    <TextBlock Text="Copyright:" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="CopyrightText" Text="" FontSize="14"/>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+
+        <Button Grid.Row="2" 
+                Content="Close" 
+                Width="100" 
+                Height="35" 
+                Click="CloseButton_Click"
+                HorizontalAlignment="Center"/>
+    </Grid>
+</Window>
+
