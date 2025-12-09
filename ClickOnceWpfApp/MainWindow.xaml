@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:ClickOnceWpfApp"
         mc:Ignorable="d"
         Title="ClickOnce WPF Application" Height="450" Width="800">
-    <Grid>
+    <Grid Background="{DynamicResource {x:Static SystemColors.GradientActiveCaptionBrushKey}}">
         <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
             <TextBlock Text="Welcome to ClickOnce WPF Application" 
                        FontSize="24" 
